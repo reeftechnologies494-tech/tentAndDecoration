@@ -409,52 +409,79 @@
                 <!-- How It Works Section -->
                 <section class="py-section-padding px-gutter max-w-container-max mx-auto">
                         <div class="text-center mb-20">
-                                <span class="font-label-sm text-secondary tracking-[0.3em] uppercase">The Journey to Elegance</span>
+                                <span class="font-label-sm text-secondary tracking-[0.3em] uppercase">The Journey to
+                                        Elegance</span>
                                 <h3 class="font-display-lg text-primary mt-4">How It Works</h3>
                         </div>
                         <div class="relative">
                                 <!-- Connection Line (Desktop) -->
-                                <div class="hidden lg:block absolute top-1/2 left-0 w-full h-[1px] bg-amber-200/30 -translate-y-1/2 z-0"></div>
-                                
+                                <div
+                                        class="hidden lg:block absolute top-1/2 left-0 w-full h-[1px] bg-amber-200/30 -translate-y-1/2 z-0">
+                                </div>
+
                                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 relative z-10">
                                         <!-- Step 1 -->
                                         <div class="flex flex-col items-center text-center group">
-                                                <div class="w-20 h-20 bg-surface rounded-full border border-amber-100 shadow-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500 bg-white">
-                                                        <span class="material-symbols-outlined text-primary text-4xl">support_agent</span>
+                                                <div
+                                                        class="w-20 h-20 bg-surface rounded-full border border-amber-100 shadow-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500 bg-white">
+                                                        <span
+                                                                class="material-symbols-outlined text-primary text-4xl">support_agent</span>
                                                 </div>
-                                                <div class="bg-secondary text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-4">Step 01</div>
-                                                <h4 class="font-noto-serif font-bold text-xl text-primary mb-3">Contact Us</h4>
-                                                <p class="text-on-surface-variant text-sm px-4">Reach out to share your vision and initial event requirements.</p>
+                                                <div
+                                                        class="bg-secondary text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-4">
+                                                        Step 01</div>
+                                                <h4 class="font-noto-serif font-bold text-xl text-primary mb-3">Contact
+                                                        Us</h4>
+                                                <p class="text-on-surface-variant text-sm px-4">Reach out to share your
+                                                        vision and initial event requirements.</p>
                                         </div>
-                                        
+
                                         <!-- Step 2 -->
                                         <div class="flex flex-col items-center text-center group">
-                                                <div class="w-20 h-20 bg-surface rounded-full border border-amber-100 shadow-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500 bg-white">
-                                                        <span class="material-symbols-outlined text-primary text-4xl">architecture</span>
+                                                <div
+                                                        class="w-20 h-20 bg-surface rounded-full border border-amber-100 shadow-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500 bg-white">
+                                                        <span
+                                                                class="material-symbols-outlined text-primary text-4xl">architecture</span>
                                                 </div>
-                                                <div class="bg-secondary text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-4">Step 02</div>
-                                                <h4 class="font-noto-serif font-bold text-xl text-primary mb-3">Customize Plan</h4>
-                                                <p class="text-on-surface-variant text-sm px-4">Collaborate with our designers to tailor every architectural detail.</p>
+                                                <div
+                                                        class="bg-secondary text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-4">
+                                                        Step 02</div>
+                                                <h4 class="font-noto-serif font-bold text-xl text-primary mb-3">
+                                                        Customize Plan</h4>
+                                                <p class="text-on-surface-variant text-sm px-4">Collaborate with our
+                                                        designers to tailor every architectural detail.</p>
                                         </div>
-                                        
+
                                         <!-- Step 3 -->
                                         <div class="flex flex-col items-center text-center group">
-                                                <div class="w-20 h-20 bg-surface rounded-full border border-amber-100 shadow-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500 bg-white">
-                                                        <span class="material-symbols-outlined text-primary text-4xl">event_seat</span>
+                                                <div
+                                                        class="w-20 h-20 bg-surface rounded-full border border-amber-100 shadow-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500 bg-white">
+                                                        <span
+                                                                class="material-symbols-outlined text-primary text-4xl">event_seat</span>
                                                 </div>
-                                                <div class="bg-secondary text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-4">Step 03</div>
-                                                <h4 class="font-noto-serif font-bold text-xl text-primary mb-3">Setup & Execution</h4>
-                                                <p class="text-on-surface-variant text-sm px-4">Our professional staff manages the complete installation with precision.</p>
+                                                <div
+                                                        class="bg-secondary text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-4">
+                                                        Step 03</div>
+                                                <h4 class="font-noto-serif font-bold text-xl text-primary mb-3">Setup &
+                                                        Execution</h4>
+                                                <p class="text-on-surface-variant text-sm px-4">Our professional staff
+                                                        manages the complete installation with precision.</p>
                                         </div>
-                                        
+
                                         <!-- Step 4 -->
                                         <div class="flex flex-col items-center text-center group">
-                                                <div class="w-20 h-20 bg-primary rounded-full shadow-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500">
-                                                        <span class="material-symbols-outlined text-white text-4xl">celebration</span>
+                                                <div
+                                                        class="w-20 h-20 bg-primary rounded-full shadow-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500">
+                                                        <span
+                                                                class="material-symbols-outlined text-white text-4xl">celebration</span>
                                                 </div>
-                                                <div class="bg-secondary text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-4">Step 04</div>
-                                                <h4 class="font-noto-serif font-bold text-xl text-primary mb-3">Enjoy Event</h4>
-                                                <p class="text-on-surface-variant text-sm px-4">Relax and experience the pinnacle of elegance at your celebration.</p>
+                                                <div
+                                                        class="bg-secondary text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-4">
+                                                        Step 04</div>
+                                                <h4 class="font-noto-serif font-bold text-xl text-primary mb-3">Enjoy
+                                                        Event</h4>
+                                                <p class="text-on-surface-variant text-sm px-4">Relax and experience the
+                                                        pinnacle of elegance at your celebration.</p>
                                         </div>
                                 </div>
                         </div>
@@ -463,9 +490,10 @@
         <!-- Sticky Buttons -->
         <div class="fixed bottom-24 right-8 z-40 flex flex-col gap-4">
                 <a class="w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-xl hover:scale-110 transition-transform active:scale-95"
-                        href="https://wa.me/yournumberhere" target="_blank">
+                        href="https://wa.me/+919992206990" target="_blank">
                         <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                                <path
+                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
                         </svg>
                 </a>
                 <button
